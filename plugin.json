@@ -1,0 +1,21 @@
+{
+  "name": "agy-pin-projects",
+  "displayName": "Project Pinboard",
+  "description": "Pin favorite Antigravity projects to a persistent launchpad with custom SVG, Emoji, or uploaded icons, auto-detected repo logos, live session status badges, and instant conversation switching.",
+  "version": "1.0.0",
+  "author": {
+    "name": "biTQ-m",
+    "url": "https://github.com/biTQ-m"
+  },
+  "homepage": "https://github.com/biTQ-m/agy-pin-projects",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/biTQ-m/agy-pin-projects.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Project Pinboard 置顶项目看板",
+    "把当前工作区项目置顶，并帮我配一个自定义图标",
+    "扫描本地项目目录图标并整理我的置顶项目列表"
+  ]
+}
