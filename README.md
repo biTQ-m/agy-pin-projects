@@ -1,5 +1,7 @@
 # Project Pinboard (`agy-pin-projects`)
 
+[![Mentioned in Awesome Antigravity Plugins](https://img.shields.io/badge/Awesome-Antigravity%20Plugins-6366f1?logo=google&logoColor=white)](https://github.com/biTQ-m/awesome-antigravity-plugins) [![Plugin Directory](https://img.shields.io/badge/Directory-bitq--m.github.io-0ea5e9)](https://bitq-m.github.io/awesome-antigravity-plugins/zh/)
+
 专为 **Antigravity 2.0 Desktop** 打造的**置顶项目启动台与自定义项目图标插件**（同时注册右侧辅助栏 `AUX_PANE` 与左侧导航栏 `SIDEBAR` 视图），弥补原生侧边栏缺少独立 `Pinned Projects` 置顶区与个性化项目图标的痛点。
 
 ## 核心特性
